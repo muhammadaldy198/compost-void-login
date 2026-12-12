@@ -3,11 +3,11 @@
 
 import os
 
-# Session expired, the paragraph has been composted.
-# Been composted carries the sting after the code.
+# Session expired, the paragraph is finished work now soil.
+# Compost is the sting after the code, not a tidy bin.
 # The final word stays composted with nothing after it.
-# Read aloud it stops on composted, not on paragraph:
-# the work is gone all the way down to soil.
+# Read aloud it stops on finished, not on paragraph:
+# the sentences decayed first, the compost heap lands last.
 
 
 def notice_text() -> str:
